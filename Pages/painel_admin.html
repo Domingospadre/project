@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Administrador</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- MENU LATERAL -->
+    <aside class="menu">
+        <h2>Admin</h2>
+
+        <nav>
+            <button onclick="mostrarEstatisticas()"> Estatísticas</button>
+            <button onclick="mostrarUtilizadores()"> Utilizadores</button>
+            <button onclick="mostrarDoacoes()">Doações</button>
+            <button onclick="mostrarReservas()"> Reservas</button>
+            <button onclick="mostrarDenuncias()"> Denúncias</button>
+            <button onclick="mostrarReservasPendentes()">Reservas Pendentes</button>
+
+        </nav>
+
+        <button class="sair" onclick="Sair()">Sair</button>
+    </aside>
+
+    <!-- CONTEÚDO DINÂMICO -->
+    <main class="conteudo" id="conteudo">
+        <h2>Bem-vindo, Administrador</h2>
+        <p>
+            Este painel permite gerir utilizadores, doações, reservas
+            e acompanhar estatísticas do sistema.
+        </p>
+    </main>
+
+</div>
+
+<script src="../javascript/admin.js"></script>
+</body>
+</html>

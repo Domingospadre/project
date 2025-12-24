@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Registo</title>
+
+    <!-- CSS do login/registo -->
+    <link rel="stylesheet" href="../css/autenticacao.css">
+</head>
+<body>
+
+<h2>Registo de Utilizador</h2>
+
+<form id="formRegisto">
+
+    <label>Nome completo:</label>
+    <input type="text" id="nome" required>
+
+    <label>Email:</label>
+    <input type="email" id="email" required>
+
+    <label>Tipo de utilizador:</label>
+    <select id="tipo" required>
+        <option value="">Selecione</option>
+        <option value="doador">Doador</option>
+        <option value="beneficiario">Beneficiário</option>
+        <option value="admin" hidden>admin</option>
+
+    </select>
+
+    <button type="submit">Registar</button>
+     <button onclick="Sair()">Voltar</button>
+</form>
+
+<p id="mensagem"></p> 
+
+<script src="../javascript/autenticacao.js"></script>
+</body>
+</html>

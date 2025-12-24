@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Doador</title>
+    <link rel="stylesheet" href="../css/painel.css">
+</head>
+<body>
+
+<!-- CABEÇALHO -->
+<header class="topo">
+    <h2>Painel do Doador</h2>
+    <button onclick="Sair()">Sair</button>
+</header>
+
+<main>
+
+<!-- FORMULÁRIO -->
+<section class="box">
+    <h3>Publicar Alimento</h3>
+
+    <form id="formAlimento">
+
+        <label>Nome do alimento *</label>
+        <input type="text" id="nome" required placeholder="Ex: Maçãs, Pão, Alface">
+
+        <label>Tipo *</label>
+        <select id="tipo" required>
+            <option value="">Selecione o tipo</option>
+            <option value="frutas">Frutas</option>
+            <option value="verduras">Verduras</option>
+            <option value="legumes">Legumes</option>
+            <option value="panificados">Panificados</option>
+            <option value="laticinios">Laticínios</option>
+            <option value="carnes">Carnes</option>
+            <option value="graos">Grãos e Cereais</option>
+            <option value="enlatados">Enlatados</option>
+            <option value="bebidas">Bebidas</option>
+            <option value="outros">Outros</option>
+        </select>
+
+        <label>Quantidade *</label>
+        <div class="quantidade-group">
+            <input type="number" id="quantidade" min="0.1" step="0.1" required placeholder="Ex: 5">
+            <select id="unidade" required>
+                <option value="">Unidade</option>
+                <option value="unidade">Unidade(s)</option>
+                <option value="kg">Quilograma(s)</option>
+            </select>
+        </div>
+
+        <label>Prazo de validade *</label>
+        <input type="date" id="prazo" required>
+
+        <button type="submit">Publicar Doação</button>
+
+        <p class="info">
+            * Campos obrigatórios. Alimentos vencidos não são aceites.
+        </p>
+    </form>
+</section>
+
+<!-- LISTA -->
+<section class="box">
+    <h3>Minhas Doações</h3>
+    <p id="contador"></p>
+<div id="lista-doacoes"></div>
+</section>
+
+
+</main>
+
+<script src="../javascript/doacoes.js"></script>
+</body>
+</html>

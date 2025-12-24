@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #b1b5bb;
+    margin: 0;
+    color: #f4f4f4;
+}
+
+header {
+
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px;
+        
+}
+
+main {
+    padding: 20px;
+}
+
+.box {
+    background-color: white;
+    background-image: url('../img/banner.png');
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+select {
+    padding: 8px;
+}
+
+.alimento {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+footer {
+    text-align: center;
+    background-color: #2e7d32;
+    padding: 10px;
+}
+.btn{
+      color: #e6e7e6;
+     border-radius: 10px;
+     padding: 8px;
+     float: right;
+     
+     
+}
+
+.topo{
+    color:#e2e6e2;
+}
+.acoes a {
+    text-decoration: none;
+
+}
+
+.parceiro-tipo{
+width: 400px;
+}
+
+

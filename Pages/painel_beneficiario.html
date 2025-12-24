@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Beneficiário</title>
+    <link rel="stylesheet" href="../css/painel.css">
+</head>
+<body>
+
+<header class="topo">
+    <h2>Painel do Beneficiário</h2>
+    <button onclick="Sair()">Sair</button>
+</header>
+
+<main>
+
+<section class="box">
+    <h3>Alimentos Disponíveis</h3>
+
+    <label>Filtrar por tipo:</label>
+    <select id="filtro" onchange="filtrar()">
+        <option value="todos">Todos</option>
+        <option value="frutas">Frutas</option>
+        <option value="verduras">Verduras</option>
+        <option value="legumes">Legumes</option>
+        <option value="panificados">Panificados</option>
+        <option value="laticinios">Laticínios</option>
+        <option value="outros">Outros</option>
+    </select>
+
+    <div id="lista-alimentos"></div>
+</section>
+
+
+<section class="box">
+    <h3>Minhas Reservas</h3>
+    <div id="historico"></div>
+</section>
+
+
+</main>
+
+<script src="../javascript/beneficiario.js"></script>
+</body>
+</html>
